@@ -1,3 +1,5 @@
+![mjas-v3 — project banner](assets/banner.svg)
+
 # 🚀 mjas-v3 (Collective Production Edition)
 
 ## 💎 Overview
